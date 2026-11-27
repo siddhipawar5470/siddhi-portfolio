@@ -237,30 +237,53 @@
     </section>
 
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
+  
+<!-- CONTACT -->
+<section id="contact" class="section contact">
 
-        <div class="contact-card">
-            <span class="contact-bow">🎀</span>
+    <div class="contact-card">
+        <span class="contact-bow">🎀</span>
 
-            <p class="eyebrow">LET'S CONNECT</p>
+        <p class="eyebrow">LET'S CONNECT</p>
 
-            <h2>Have an idea? <span>Let's create!</span></h2>
+        <h2>Have an idea? <span>Let's create!</span></h2>
 
-            <p>
-                I'd love to connect, learn and explore
-                new creative opportunities.
-            </p>
+        <p>
+            I'd love to connect, learn and explore
+            new creative opportunities.
+        </p>
 
-            <a href="https://mail.google.com/"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="btn">
-                Say Hello ✉
-            </a>
-        </div>
+        <form id="enquiry-form">
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
 
-    </section>
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Send Enquiry ✨
+            </button>
+        </form>
+
+        <p id="form-status"></p>
+    </div>
+
+</section>
+
 
 
     <!-- FOOTER -->
@@ -271,6 +294,7 @@
 
 
     <script src="script.js"></script>
+<script type="module" src="enquiry.js"></script>
 
 </body>
 </html>
